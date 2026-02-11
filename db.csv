@@ -1,0 +1,101 @@
+id,name,category,unitcost,quantity
+1,Apparel Item 125,Apparel,35.61,71
+2,Apparel Item 792,Apparel,73.17,302
+3,Toys Item 132,Toys,46.84,258
+4,Pet Item 127,Pet Supplies,143.76,359
+5,Grocery Item 529,Grocery,29.86,414
+6,Electronics Item 877,Electronics,635.86,174
+7,Office Item 259,Office Supplies,61.31,52
+8,Apparel Item 489,Apparel,110.93,309
+9,Office Item 926,Office Supplies,37.28,63
+10,Toys Item 180,Toys,166.55,316
+11,Sports Item 691,Sports,35.26,338
+12,Automotive Item 891,Automotive,32.52,119
+13,Apparel Item 489,Apparel,84.45,186
+14,Home Item 479,Home & Kitchen,204.34,359
+15,Apparel Item 723,Apparel,71.76,125
+16,Home Item 573,Home & Kitchen,296.95,327
+17,Grocery Item 324,Grocery,42.29,397
+18,Electronics Item 334,Electronics,729.41,205
+19,Office Item 167,Office Supplies,75.48,448
+20,Sports Item 317,Sports,163.08,468
+21,Beauty Item 246,Beauty,38.49,287
+22,Grocery Item 369,Grocery,21.98,298
+23,Toys Item 470,Toys,199.51,260
+24,Beauty Item 193,Beauty,129.43,78
+25,Home Item 911,Home & Kitchen,182.95,197
+26,Toys Item 710,Toys,107.70,497
+27,Grocery Item 981,Grocery,34.32,58
+28,Grocery Item 868,Grocery,32.40,57
+29,Office Item 545,Office Supplies,1.25,369
+30,Office Item 612,Office Supplies,41.10,54
+31,Office Item 961,Office Supplies,49.10,78
+32,Sports Item 880,Sports,381.76,472
+33,Grocery Item 100,Grocery,24.93,57
+34,Sports Item 999,Sports,324.25,122
+35,Electronics Item 346,Electronics,853.57,43
+36,Beauty Item 935,Beauty,114.56,392
+37,Home Item 231,Home & Kitchen,284.58,84
+38,Office Item 640,Office Supplies,34.42,108
+39,Grocery Item 873,Grocery,10.85,159
+40,Toys Item 787,Toys,89.86,264
+41,Beauty Item 223,Beauty,11.47,10
+42,Pet Item 667,Pet Supplies,45.59,36
+43,Electronics Item 334,Electronics,52.49,169
+44,Apparel Item 626,Apparel,88.62,109
+45,Grocery Item 235,Grocery,44.23,295
+46,Beauty Item 348,Beauty,121.50,97
+47,Apparel Item 199,Apparel,49.28,210
+48,Beauty Item 984,Beauty,101.65,330
+49,Apparel Item 162,Apparel,47.41,441
+50,Apparel Item 354,Apparel,72.03,71
+51,Toys Item 287,Toys,52.95,472
+52,Apparel Item 553,Apparel,111.99,50
+53,Electronics Item 767,Electronics,756.52,496
+54,Apparel Item 871,Apparel,25.79,248
+55,Beauty Item 318,Beauty,135.55,84
+56,Toys Item 102,Toys,55.97,401
+57,Beauty Item 392,Beauty,143.67,401
+58,Grocery Item 777,Grocery,8.58,151
+59,Automotive Item 159,Automotive,192.05,382
+60,Sports Item 158,Sports,194.89,470
+61,Grocery Item 261,Grocery,25.87,435
+62,Home Item 170,Home & Kitchen,205.80,120
+63,Toys Item 222,Toys,115.65,296
+64,Pet Item 140,Pet Supplies,85.00,298
+65,Pet Item 635,Pet Supplies,53.62,342
+66,Sports Item 344,Sports,59.29,330
+67,Office Item 568,Office Supplies,60.39,37
+68,Electronics Item 569,Electronics,517.61,51
+69,Apparel Item 650,Apparel,38.15,477
+70,Sports Item 170,Sports,152.84,80
+71,Beauty Item 953,Beauty,46.76,413
+72,Grocery Item 108,Grocery,28.17,477
+73,Apparel Item 999,Apparel,19.43,54
+74,Grocery Item 259,Grocery,30.63,367
+75,Sports Item 308,Sports,342.33,258
+76,Beauty Item 357,Beauty,127.21,47
+77,Toys Item 949,Toys,4.68,394
+78,Home Item 752,Home & Kitchen,56.85,226
+79,Grocery Item 822,Grocery,1.46,38
+80,Home Item 658,Home & Kitchen,117.06,282
+81,Home Item 540,Home & Kitchen,99.38,460
+82,Electronics Item 466,Electronics,243.34,52
+83,Sports Item 898,Sports,350.88,498
+84,Pet Item 867,Pet Supplies,186.11,442
+85,Home Item 919,Home & Kitchen,265.60,12
+86,Home Item 854,Home & Kitchen,236.88,210
+87,Automotive Item 373,Automotive,246.93,195
+88,Electronics Item 979,Electronics,199.62,470
+89,Beauty Item 458,Beauty,119.70,116
+90,Automotive Item 124,Automotive,142.46,142
+91,Apparel Item 891,Apparel,85.18,204
+92,Grocery Item 439,Grocery,6.64,496
+93,Office Item 282,Office Supplies,78.69,19
+94,Apparel Item 710,Apparel,96.06,160
+95,Toys Item 720,Toys,26.66,460
+96,Pet Item 294,Pet Supplies,142.33,0
+97,Grocery Item 925,Grocery,36.24,379
+98,Automotive Item 472,Automotive,332.35,471
+99,Sports Item 738,Sports,340.41,368
+100,Office Item 619,Office Supplies,33.25,206
