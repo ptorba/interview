@@ -1,0 +1,14 @@
+{
+  "name": "interview-api",
+  "version": "1.0.0",
+  "description": "Node.js API equivalent of the Flask app",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "csv-parse": "^5.5.6"
+  }
+}
